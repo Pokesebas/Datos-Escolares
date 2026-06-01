@@ -1,0 +1,53 @@
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.exe.config
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.exe
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.pdb
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Entidades.dll
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Negocio.dll
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Datos.dll
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Entidades.pdb
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Negocio.pdb
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Datos.pdb
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.AssemblyReference.cache
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.Form1.resources
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.Properties.Resources.resources
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.GenerateResource.cache
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Pre.6F14CCC0.Up2Date
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.exe
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.pdb
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.exe.config
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.exe.config
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.exe
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.pdb
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Entidades.dll
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Negocio.dll
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Datos.dll
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Entidades.pdb
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Negocio.pdb
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Datos.pdb
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.AssemblyReference.cache
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.Form1.resources
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.Properties.Resources.resources
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.GenerateResource.cache
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Pre.6F14CCC0.Up2Date
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.exe
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.pdb
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.exe.config
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.exe
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Presentacion.pdb
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Entidades.dll
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Negocio.dll
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Datos.dll
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Entidades.pdb
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Negocio.pdb
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\bin\Debug\Capa_Datos.pdb
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.AssemblyReference.cache
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.Form1.resources
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.Form2.resources
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.Properties.Resources.resources
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.GenerateResource.cache
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Pre.6F14CCC0.Up2Date
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.exe
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Presentacion\obj\Debug\Capa_Presentacion.pdb

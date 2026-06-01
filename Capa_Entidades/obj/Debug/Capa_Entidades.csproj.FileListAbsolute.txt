@@ -1,0 +1,18 @@
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Entidades\bin\Debug\Capa_Entidades.dll
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Entidades\bin\Debug\Capa_Entidades.pdb
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.csproj.AssemblyReference.cache
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.csproj.CoreCompileInputs.cache
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.dll
+C:\Users\Raily\OneDrive\Desktop\C# desarrollo de apps\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.pdb
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Entidades\bin\Debug\Capa_Entidades.dll
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Entidades\bin\Debug\Capa_Entidades.pdb
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.csproj.AssemblyReference.cache
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.csproj.CoreCompileInputs.cache
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.dll
+C:\Users\Sebastian Sanchez\Desktop\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.pdb
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Entidades\bin\Debug\Capa_Entidades.dll
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Entidades\bin\Debug\Capa_Entidades.pdb
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.csproj.AssemblyReference.cache
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.csproj.CoreCompileInputs.cache
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.dll
+C:\Users\Sebastian Sanchez\Desktop\arregladop\Sistema_escolar\Capa_Entidades\obj\Debug\Capa_Entidades.pdb
